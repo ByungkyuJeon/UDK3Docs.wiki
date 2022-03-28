@@ -1,4 +1,6 @@
 <details><summary>Useful Funcs</summary>
-- subpage 1
-- subpage 2
+<ul>
+      <li>Sub-page</li>
+      <li>Sub-page two</li>
+</ul>
 </details>
